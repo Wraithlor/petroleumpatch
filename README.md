@@ -5,7 +5,7 @@ It makes late-game oil technology reachable in a resource-limited world, adds au
 refining routes, and calms rift-related hostile spawns.
 
 - **ModID:** `petroleumpatch`
-- **Version:** 1.7.1
+- **Version:** 1.7.2
 - **Side:** Universal (server-side changes; no client code)
 
 ## Why this patch exists
