@@ -22,6 +22,7 @@ island-based industry. The spawn changes support the same setting.
 - The hot bulb engine uses a copper plate at the top center and a zinc plate at the bottom center, so it stays distinct from the diesel engine.
 - The oil pump is retextured to match its new iron construction.
 - The original iron oil-pump recipe is kept.
+- Tank plating and fluid pipes no longer share the vanilla iron-plaque recipe. Tank plating is 2 iron plates + 1 iron nails/strips → 8 blocks (same cost per block as before); fluid pipes are 1 iron plate + 2 iron nails/strips → 64 pipes. Iron plaques are craftable again.
 
 ### Colonial Firearms compatibility (optional)
 - When Colonial Firearms is installed, its ammunition manufacturing is iron-age: the Primer Press, Cartridge Draw Press, Cartridge Loading Press, Shot Dripper, and all four casing dies use iron instead of steel.

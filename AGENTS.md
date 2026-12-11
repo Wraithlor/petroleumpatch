@@ -45,7 +45,7 @@ current ID is `petroleumpatch`; keep it stable once released.
 
 - Validate every edited `.json` file with `python3 -c "import json;json.load(...)"`.
 - The server loads this repository through a bind mount at
-  `/vintagestory/data/Mods/petroleumpatch` (host path `/hdd/repos/petroleumpatch`).
+  `/vintagestory/data/Mods/petroleumpatch` (host path `/hdd/opencode/VintageStory/petroleumpatch`).
 - A server restart is required to load changed assets: `docker restart vintagestory_1_22_7`.
   Do not restart the live server without asking first; check
   `docker logs --tail 20 vintagestory_1_22_7` afterwards for asset or patch errors.

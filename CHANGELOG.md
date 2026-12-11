@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.7.2
+
+- Tank plating and fluid pipes no longer share a recipe with the vanilla iron plaque. All three used 1 iron plate + 1 iron nails/strips, shapeless, so only one of them could ever be crafted.
+- Tank plating is now 2 iron plates + 1 iron nails/strips → 8 blocks, same cost per block as before (1 plate + 1 nails per 4 blocks).
+- Fluid pipes are now 1 iron plate + 2 iron nails/strips → 64 pipes, same yield as before.
+- Iron plaques are craftable again.
+
 ## 1.7.1
 
 - Added an optional VsVillage compatibility patch that caps the angler villager's fishing pathfinder at 2,000 nodes instead of 15,000.
